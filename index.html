@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chimica e storia facile</title>
+<meta name="claude:search" content="A study guide in very simple Italian for two school subjects, chemistry and twentieth-century history, with English help. Readers open 24 short lessons, hover or tap underlined words for an explanation, answer quizzes, solve generated chemistry exercises, flip flashcards and put events in order. Bold blue and red poster look. Also known as a revision site, exam prep or guida di studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#fff,#121316);--ink:light-dark(#15171c,#f2f1ed);--dim:light-dark(#4d535f,#b9bcc5);--line:light-dark(#d5d8df,#383b43);--panel:light-dark(#f4f4f1,#1c1e23);
+  --chi:light-dark(#0a4bd0,#0d43ad);--chi-t:light-dark(#0a4bd0,#93b7ff);--chi-s:light-dark(#e4edff,#18233d);
+  --sto:light-dark(#b3261a,#96210f);--sto-t:light-dark(#a92014,#ff9f8f);--sto-s:light-dark(#ffe9e4,#381b16);
+  --mark:#ffd92e;--mark-s:light-dark(#fff6c4,#3b3410);
+  --ok:light-dark(#0b6b3a,#7fe0a8);--ok-s:light-dark(#dcf5e6,#12301f);--no:light-dark(#a92014,#ff9f8f);--no-s:light-dark(#ffe3de,#3a1a15);
+  --a:light-dark(#15171c,#2a2d34);--at:var(--ink);--as:var(--panel)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body[data-s=c]{--a:var(--chi);--at:var(--chi-t);--as:var(--chi-s)}
+body[data-s=s]{--a:var(--sto);--at:var(--sto-t);--as:var(--sto-s)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Archivo,"Arial Black",system-ui,sans-serif;font-stretch:115%;font-weight:800;line-height:1.08;letter-spacing:-.015em;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,5.2vw,50px)}h2{font-size:clamp(24px,3.4vw,34px)}h3{font-size:clamp(20px,2.4vw,24px);margin:1.7em 0 .5em}
+p{margin:0 0 .9em}a{color:var(--at)}sub,sup{font-size:.7em;line-height:0}
+:focus-visible{outline:3px solid var(--at);outline-offset:3px;border-radius:3px}
+[hidden]{display:none!important}
+.wrap{max-width:1160px;margin:auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(28px,5vw,60px)}
+
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:3px solid var(--a)}
+nav div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;display:flex;align-items:center;min-height:52px;padding:0 13px;color:var(--ink);text-decoration:none;font-weight:700;font-size:17px}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav a[aria-current]{background:var(--a);color:#fff}
+
+/* parole spiegate */
+.t{cursor:help;font-weight:700;text-decoration:underline dotted 2px var(--at);text-underline-offset:4px;border-radius:2px}
+.t:hover,.t.on{background:var(--mark);color:#15171c}
+#pop{position:absolute;z-index:15;width:min(330px,calc(100vw - 24px));padding:14px 16px;background:light-dark(#15171c,#f7f6f2);color:light-dark(#fff,#15171c);border-radius:10px;box-shadow:0 10px 30px #0006;font-size:17px;line-height:1.45}
+#pop b{display:block;font-family:Archivo,sans-serif;font-size:19px}#pop p{margin:4px 0 0}
+#pop [lang]{margin-top:9px;padding-top:9px;border-top:1px solid light-dark(#ffffff40,#00000030);font-size:16px}
+.en{font-weight:700;font-size:13px;background:var(--mark);color:#15171c;border-radius:4px;padding:1px 6px;margin-right:6px}
+
+/* inizio */
+.top{padding-block:clamp(20px,3.4vw,40px) clamp(18px,2.6vw,30px)}
+.top p{max-width:62ch;margin:.7em 0 0;font-size:19px}
+.posters{display:grid;grid-template-columns:1fr 1fr}
+.posters a{position:relative;display:block;height:clamp(300px,46vw,500px);overflow:hidden;color:#fff;text-decoration:none}
+.posters svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .5s}
+.posters a:hover svg{transform:scale(1.03)}
+.posters span{position:absolute;left:max(16px,4vw);top:clamp(18px,3vw,34px);right:16px}
+.posters .big{display:block;font-size:clamp(34px,6vw,68px)}
+.posters small{display:block;font-size:18px;margin-top:8px;max-width:22ch;line-height:1.35}
+.posters em{position:absolute;left:max(16px,4vw);bottom:20px;font-style:normal;font-weight:700;background:var(--mark);color:#15171c;padding:10px 16px;border-radius:8px}
+.posters a:focus-visible{outline-offset:-6px;outline-color:var(--mark)}
+@media(max-width:1150px){.posters small{max-width:14ch;font-size:16px}}
+@media(max-width:600px){.posters{grid-template-columns:1fr}.posters a{height:270px}nav div{gap:0}nav a{padding:0 8px;font-size:16px}}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,44px);margin:26px 0 0;padding:0;list-style:none}
+.how b{display:block;font-family:Archivo,sans-serif;font-size:22px;font-stretch:112%;margin-bottom:4px}
+@media(max-width:760px){.how{grid-template-columns:1fr}}
+
+/* righe con link: lezioni, pratica, linea del tempo */
+.rows{list-style:none;margin:20px 0 0;padding:0;border-top:2px solid var(--ink)}
+.rows a{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:15px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.rows a:hover{background:var(--as)}
+.rows b{font-size:20px;line-height:1.3}.rows i{font-style:normal;font-family:Archivo,sans-serif;font-weight:800;font-size:20px;color:var(--at)}
+.rows small{grid-column:2/-1;font-size:16px;color:var(--dim);line-height:1.4}
+.rows u{text-decoration:none;font-size:15px;font-weight:700;color:var(--ok);white-space:nowrap}
+.rows.date a{grid-template-columns:9.2em minmax(0,1fr)}.rows.date b{font-size:18px;font-weight:400}.rows.date i{font-size:17px}
+@media(max-width:600px){.rows.date a{grid-template-columns:1fr;gap:0}}
+
+/* lezione */
+.head{background:var(--a);color:#fff}.head a{color:#fff}.head .en{margin-right:8px}
+.head h1{max-width:24ch;margin:.35em 0 .4em}.head .band{padding-block:clamp(22px,3.4vw,42px)}.head p{max-width:64ch;margin:0;font-size:18px}
+.lesson{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(28px,5vw,72px);align-items:start}
+.lesson main>p,.lesson main>ul,.lesson main>ol{max-width:66ch}
+.lesson main>:first-child{margin-top:0}
+aside{position:sticky;top:76px;max-height:calc(100vh - 96px);overflow:auto;background:var(--as);border-radius:12px;padding:16px 18px}
+aside summary{font:800 19px Archivo,sans-serif;cursor:pointer;min-height:32px}
+aside ul{list-style:none;margin:8px 0 0;padding:0;font-size:16px;line-height:1.4}aside li{padding:6px 0;border-top:1px solid var(--line)}aside li span[lang]{display:block;color:var(--dim)}
+@media(max-width:960px){.lesson{grid-template-columns:minmax(0,1fr);gap:24px}aside{position:static;max-height:none;order:-1}}
+ul,ol{padding-left:1.35em;margin:0 0 1em}li{margin:.3em 0}
+.g{font:800 clamp(18px,3.2vw,25px)/1.3 Archivo,sans-serif;color:var(--at);background:var(--as);border-radius:10px;padding:14px 18px;margin:14px 0;text-align:center;text-wrap:balance}
+.box{border-radius:12px;padding:15px 18px;margin:20px 0;max-width:72ch}.box p{margin:0}.box>b{display:block;font:800 18px Archivo,sans-serif;margin-bottom:3px}
+.k{background:var(--mark);color:#15171c}.k .t{text-decoration-color:#15171c}.m{background:var(--mark-s)}.x{border:2px solid var(--line)}
+.e{background:var(--panel)}.e ol{margin:8px 0}.e .r{font-weight:700;color:var(--ok)}
+.scroll{overflow-x:auto;margin:16px 0 22px}
+table{border-collapse:collapse;width:100%;font-size:17px;line-height:1.42}
+th{text-align:left;font-family:Archivo,sans-serif;font-size:16px;border-bottom:2px solid var(--ink);padding:8px 14px 8px 0;vertical-align:bottom}
+td{border-bottom:1px solid var(--line);padding:10px 14px 10px 0;vertical-align:top}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:10px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--dim);font-size:15px}.stack td[data-l=""]{display:block;font-weight:700}.stack td[data-l=""]::before{display:none}}
+.chain{list-style:none;padding:0;margin:16px 0 22px;display:flex;flex-wrap:wrap;gap:8px 0;max-width:none}
+.chain li{margin:0;background:var(--as);padding:10px 30px 10px 26px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%);font-size:17px;line-height:1.35;display:flex;align-items:center;max-width:100%}
+.chain li:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);padding-left:16px}
+.chain li:last-child{background:var(--a);color:#fff;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,14px 50%)}
+@media(max-width:640px){.chain{display:grid;gap:22px}.chain li,.chain li:first-child,.chain li:last-child{clip-path:none;padding:10px 16px;border-radius:8px;position:relative}.chain li+li::before{content:"↓";position:absolute;top:-24px;left:18px;color:var(--ink);font-weight:700}}
+
+/* figure */
+figure{margin:20px 0 26px;padding:18px;background:var(--as);border-radius:14px}
+figcaption{font-size:16px;color:var(--dim);margin-top:10px}
+canvas{display:block;width:100%;height:240px;background:var(--bg);border-radius:10px}
+input[type=range]{width:100%;height:44px;accent-color:var(--at)}
+.read{display:flex;flex-wrap:wrap;gap:0 16px;align-items:baseline;margin-top:12px}.read .big{font-size:30px}
+.bar{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:10px;align-items:center;margin:7px 0;font-size:16px}
+.bar div{display:flex;align-items:center;gap:8px}.bar s{display:block;height:20px;background:var(--at);border-radius:3px;text-decoration:none;flex:none}.bar .fl s{background:var(--mark);outline:1px solid #0003}
+.stk{display:flex;height:46px;border-radius:8px;overflow:hidden;margin:5px 0 4px;color:#fff;font-weight:700;font-size:15px}.stk span{display:grid;place-items:center;border-right:2px solid var(--as)}.stk span:last-child{border:0}
+.pass{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pass ul{list-style:none;padding:0;margin:8px 0 0}.pass li{padding:8px 0;border-top:1px solid var(--line);line-height:1.35}.pass b{display:block}.pass>div>strong{font-family:Archivo,sans-serif;font-size:19px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}.duo>div{border-radius:10px;padding:16px;color:#fff;background:var(--a)}.duo>div+div{background:light-dark(#2b2f38,#3a3f4a)}.duo b{font:800 20px Archivo,sans-serif;display:block}.duo ul{padding:0;list-style:none;margin:8px 0 0}
+@media(max-width:520px){.pass{grid-template-columns:1fr}}
+.at{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;font:700 14px "Atkinson Hyperlegible",sans-serif;margin:1px -3px 1px 0;border:1.5px solid #0004}
+.mols{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.mol{display:flex;flex-wrap:wrap;max-width:210px;background:var(--bg);border-radius:12px;padding:8px 12px 8px 9px}
+.trincea{display:block;width:100%;max-width:640px;margin:auto}
+
+/* controlli */
+button,.btn,select,input[type=text]{font:inherit;min-height:46px;border-radius:9px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:9px 16px}
+button,.btn{cursor:pointer;font-weight:700}button:hover:not(:disabled){border-color:var(--at)}
+.go{background:var(--a);border-color:var(--a);color:#fff;text-decoration:none;display:inline-flex;align-items:center}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0;align-items:center}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=text]{width:9em}label,select{max-width:100%}
+
+/* domande */
+.quiz{background:var(--panel)}
+.q{margin:0;padding:20px 0;border:0;border-top:1px solid var(--line)}.q>p:first-child{font-weight:700;font-size:19px;margin-bottom:10px;max-width:60ch}
+.opts{display:grid;gap:8px;max-width:640px}.opts button{text-align:left;font-weight:400;line-height:1.35}
+.opts .ok{background:var(--ok-s);border-color:var(--ok);color:var(--ok);font-weight:700}.opts .no{background:var(--no-s);border-color:var(--no);color:var(--no)}
+.opts button:disabled{cursor:default;opacity:1}.why{margin:10px 0 0;max-width:62ch}.why:empty{display:none}
+.score{font-size:20px;font-weight:700}
+details.o{border-top:1px solid var(--line);padding:14px 0;max-width:74ch}details.o summary{cursor:pointer;font-weight:700;font-size:19px;min-height:32px}details.o p{margin:10px 0 0}
+.pager{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-top:26px}
+.card{display:grid;place-content:center;text-align:center;min-height:270px;padding:26px;border-radius:16px;background:var(--a);color:#fff;gap:10px;max-width:640px}.card .big{font-size:clamp(28px,6vw,46px);overflow-wrap:anywhere}.card p{margin:0;font-size:20px}
+.ord button{display:grid;grid-template-columns:2em minmax(0,1fr);text-align:left;font-weight:400}
+.gl{columns:2;column-gap:48px;margin:20px 0 0}.gl div{break-inside:avoid;padding:11px 0;border-bottom:1px solid var(--line)}.gl dt{font-weight:700;font-size:19px}.gl dd{margin:0}.gl dd[lang]{color:var(--dim);font-size:16px}
+@media(max-width:760px){.gl{columns:1}}
+footer{background:light-dark(#15171c,#0b0c0e);color:#fff;font-size:16px}footer p{max-width:78ch;margin:0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Menu"><div class="wrap" style="padding-inline:max(4px,calc(4vw - 13px))">
+  <a href="#inizio">Inizio</a><a href="#chimica">Chimica</a><a href="#storia">Storia</a><a href="#pratica">Allenati</a><a href="#parole">Parole</a>
+</div></nav>
+
+<div id="home">
+  <header class="wrap top">
+    <h1 tabindex="-1">Chimica e storia, in italiano facile</h1>
+    <p>Frasi corte e parole semplici. Una parola è difficile? Tocca o passa il mouse sulle parole sottolineate, come <span class="t" data-w="densità">densità</span> o <span class="t" data-w="trincea">trincea</span>: vedi la spiegazione e l’inglese.</p>
+  </header>
+  <div class="posters">
+    <a href="#chimica" style="background:#0a4bd0">
+      <svg viewBox="0 0 600 460" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <defs><linearGradient id="lq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fe0ff"/><stop offset="1" stop-color="#1690f0"/></linearGradient><clipPath id="fk"><path d="M352 120v108L238 400q-14 30 20 30h264q34 0 20-30L428 228V120z"/></clipPath></defs>
+        <circle cx="520" cy="110" r="210" fill="#1f63ea"/><rect y="430" width="600" height="30" fill="#07349a"/>
+        <g clip-path="url(#fk)"><rect x="200" y="100" width="380" height="340" fill="#ffffff26"/><path d="M200 300q50-18 100 0t100 0 100 0 100 0v140H200z" fill="url(#lq)"/><path d="M428 100h140v340H470z" fill="#04257045"/></g>
+        <path d="M352 120v108L238 400q-14 30 20 30h264q34 0 20-30L428 228V120" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><rect x="338" y="106" width="104" height="18" rx="9" fill="#fff"/>
+        <path d="M366 236L268 386" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".55"/>
+        <g fill="#fff"><circle cx="330" cy="372" r="13" opacity=".8"/><circle cx="386" cy="340" r="9" opacity=".8"/><circle cx="428" cy="392" r="17" opacity=".7"/><circle cx="372" cy="402" r="7"/><circle cx="462" cy="352" r="8" opacity=".8"/><circle cx="392" cy="268" r="7" opacity=".7"/><circle cx="380" cy="200" r="6" opacity=".6"/></g>
+        <g stroke="#07349a" stroke-width="3"><circle cx="518" cy="178" r="22" fill="#fff"/><circle cx="566" cy="122" r="22" fill="#fff"/><circle cx="522" cy="134" r="36" fill="#ff5a3c"/></g><path d="M500 118a28 28 0 0 1 22-14" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" opacity=".7"/>
+      </svg>
+      <span><b class="big">Chimica</b><small>Dalla materia alle formule.<br>12 lezioni</small></span><em>Inizia chimica</em>
+    </a>
+    <a href="#storia" style="background:#b3261a">
+      <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a81f14"/><stop offset="1" stop-color="#f08a4b"/></linearGradient></defs>
+        <rect width="600" height="460" fill="url(#sk)"/><circle cx="430" cy="236" r="104" fill="#ffe2b0"/>
+        <path d="M0 300l90-26 84 18 110-30 96 26 104-22 116 20v170H0z" fill="#c4482c"/>
+        <path d="M0 340q90-26 190-8t210-6 200 4v130H0z" fill="#7c1d14"/>
+        <g transform="translate(396 128) rotate(-8)" fill="#3d0d0a"><path d="M-62 0q60-16 118-3l16-20 8 2-6 30q-70 16-132 4z"/><rect x="-44" y="-28" width="78" height="7" rx="3"/><rect x="-48" y="12" width="84" height="7" rx="3"/><path d="M-34-24v40M22-24v40" stroke="#3d0d0a" stroke-width="3"/><path d="M-66-20v44" stroke="#3d0d0a" stroke-width="4"/></g>
+        <g stroke="#2a0806" stroke-width="7" stroke-linecap="round"><path d="M70 392l34-84M104 392L70 308M262 384l34-84M296 384l-34-84M486 392l34-84M520 392l-34-84"/></g>
+        <g stroke="#2a0806" stroke-width="3" fill="none"><path d="M0 340q44 18 87 6t95-4 97-6 112 10 112-2 97-6M0 362q44-16 87 0t95-6 97 0 112-6 112 8 97-4"/><path d="M36 336l10 16M46 336l-10 16M150 336l10 16M160 336l-10 16M216 332l10 16M226 332l-10 16M352 338l10 16M362 338l-10 16M428 338l10 16M438 338l-10 16M560 334l10 16M570 334l-10 16"/></g>
+        <path d="M0 410q60-14 120 0t130-4 120 6 120-6 110 2v52H0z" fill="#2a0806"/>
+        <g transform="translate(84)"><g fill="#160403"><path d="M150 420q0-44 38-44t38 44l12 6v34h-100v-34z"/><path d="M246 428q0-38 33-38t33 38l10 6v26h-86v-26z"/><path d="M352 424q0-42 36-42t36 42l11 6v30h-94v-30z"/></g>
+        <path d="M160 412q4-26 26-28M362 416q4-24 24-26" stroke="#f08a4b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+      </svg>
+      <span><b class="big">Storia</b><small>Dalla Grande guerra al New&nbsp;Deal.<br>12 lezioni</small></span><em>Inizia storia</em>
+    </a>
+  </div>
+  <section class="wrap band">
+    <h2>Come studiare: 20 minuti al giorno</h2>
+    <ol class="how">
+      <li><b>Leggi una lezione</b>Guarda prima le parole chiave. Poi leggi piano. Alla fine ripeti a voce alta il riquadro giallo.</li>
+      <li><b>Rispondi alle domande</b>Ogni lezione ha un piccolo quiz e una domanda aperta. Prova a rispondere prima di guardare la soluzione.</li>
+      <li><b>Torna il giorno dopo</b>Ripassa le parole con le carte e fai una prova di verifica. Ripetere è il segreto per ricordare.</li>
+    </ol>
+    <div class="acts"><a class="btn go" id="next" href="#c1">Comincia dalla prima lezione</a><a class="btn go" href="#pratica" style="background:var(--mark);border-color:var(--mark);color:#15171c">Vai agli esercizi</a></div>
+  </section>
+</div>
+<div id="app"></div>
+<footer><div class="wrap band"><p>Questa guida usa le slide e gli esercizi della classe, riscritti in italiano semplice. Se il prof spiega una cosa in modo diverso, segui il prof. I tuoi progressi restano solo in questo browser.</p></div></footer>
+<div id="pop" role="tooltip" hidden></div>
+
+<script src="parole.js"></script>
+<script src="chimica.js"></script>
+<script src="storia.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
